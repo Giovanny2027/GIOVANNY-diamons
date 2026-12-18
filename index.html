@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Recargas y tarjetas para tus juegos favoritos en RIEMSA.">
+  <title>RIEMSA — Recarga tus juegos favoritos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="header-inner wrap">
+      <a class="brand" href="#inicio" aria-label="RIEMSA, inicio"><span class="brand-mark">♨</span><span>RIEM<span>SA</span></span></a>
+      <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+        <a href="#recargas">Recargas</a><a href="#tarjetas">Tarjetas</a><a href="#juegos">Juegos</a><a href="#ranking">Ranking</a>
+      </nav>
+      <a class="header-cta" href="#recargas">Recargar ahora <span>↗</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+    <div class="light-string" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero wrap reveal">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> RECARGAS PARA GAMERS · PEREIRA</p>
+        <h1>RECARGA TUS JUEGOS <em>FAVORITOS</em></h1>
+        <p class="hero-lede">Diamantes, monedas y pases para tus juegos favoritos. Encuentra tu recarga y prepárate para la siguiente partida.</p>
+        <div class="hero-actions"><a class="button button-red" href="#recargas">VER RECARGAS <span>↓</span></a><a class="text-link" href="#juegos">Explorar juegos <span>↗</span></a></div>
+        <div class="hero-proof"><span class="proof-icon">✦</span><span>Tu juego, tu recarga, tu siguiente victoria.</span></div>
+      </div>
+      <div class="hero-art" aria-label="Arte de Free Fire">
+        <div class="art-frame"><img src="./assets/images/free-fire.jpg" alt="Arte promocional de Free Fire" fetchpriority="high"><div class="art-shade"></div><div class="hero-stamp"><small>RECARGAS</small><strong>RIEMSA</strong><span>JUEGA A TU MANERA</span></div></div>
+        <span class="art-ring ring-a"></span><span class="art-ring ring-b"></span><span class="art-spark">✦</span>
+      </div>
+      <div class="hero-index"><span>01</span><i></i><span>06</span></div>
+    </section>
+
+    <section class="section wrap reveal" id="recargas">
+      <div class="section-head"><div><p class="eyebrow">FREE FIRE · RECARGAS</p><h2>ELIGE TU <em>RECARGA</em></h2><p class="section-copy">Selecciona un paquete para consultar disponibilidad y precio.</p></div><span class="section-mark">01 / RECARGAS</span></div>
+      <div class="topup-shell glass-panel">
+        <div class="topup-intro"><span class="small-icon">✦</span><div><h3>Diamantes Free Fire</h3><p>Paquetes de diamantes con bono de referencia.</p></div><span class="live-label"><i></i> CATÁLOGO</span></div>
+        <div class="package-grid" id="package-grid"></div>
+        <div class="purchase-note"><span>ⓘ</span> Los precios y la disponibilidad se confirman antes de pagar. Esta página aún no tiene pasarela de pago conectada.</div>
+      </div>
+    </section>
+
+    <section class="section wrap reveal" id="tarjetas">
+      <div class="section-head"><div><p class="eyebrow">TARJETAS FREE FIRE</p><h2>DIAMANTES <em>TODOS LOS DÍAS</em></h2><p class="section-copy">Compras una tarjeta y recibes diamantes cada día al entrar al juego.</p></div><span class="section-mark">02 / TARJETAS</span></div>
+      <div class="cards-stack" id="cards-stack"></div>
+      <p class="fine-print">Las recompensas diarias se reclaman dentro del juego. Consulta condiciones y disponibilidad antes de comprar.</p>
+    </section>
+
+    <section class="section games-section" id="juegos">
+      <div class="wrap reveal"><div class="section-head"><div><p class="eyebrow">CATÁLOGO</p><h2>TODOS LOS <em>JUEGOS</em></h2><p class="section-copy">Busca el juego que quieres recargar.</p></div><span class="section-mark">03 / CATÁLOGO</span></div>
+        <div class="game-grid">
+          <a class="game-card game-fire" href="#recargas"><div class="game-image"><img src="./assets/images/free-fire.jpg" alt="Free Fire" loading="lazy"><span class="game-tag tag-red">PRINCIPAL</span></div><div class="game-title">FREE FIRE <span>↗</span></div></a>
+          <a class="game-card" href="#recargas"><div class="game-image"><img src="./assets/images/mobile-legends.webp" alt="Mobile Legends: Bang Bang" loading="lazy"><span class="game-tag tag-blue">DESTACADO</span></div><div class="game-title">MOBILE LEGENDS BANG BANG <span>↗</span></div></a>
+          <a class="game-card" href="#recargas"><div class="game-image"><img src="./assets/images/pubg-reference.jpg" alt="PUBG Mobile" loading="lazy"></div><div class="game-title">PUBG MOBILE <span>↗</span></div></a>
+          <a class="game-card art-blood" href="#recargas"><div class="game-image"><img src="./assets/images/blood-strike.jpg" alt="Blood Strike" loading="lazy"></div><div class="game-title">BLOOD STRIKE <span>↗</span></div></a>
+          <a class="game-card art-arena" href="#recargas"><div class="game-image"><img src="./assets/images/arena-breakout.jpg" alt="Arena Breakout" loading="lazy"></div><div class="game-title">ARENA BREAKOUT <span>↗</span></div></a>
+          <a class="game-card art-honor" href="#recargas"><div class="game-image"><img src="./assets/images/honor-of-kings.jpg" alt="Honor of Kings" loading="lazy"></div><div class="game-title">HONOR OF KINGS <span>↗</span></div></a>
+          <a class="game-card art-delta" href="#recargas"><div class="game-image"><img src="./assets/images/delta-force.jpg" alt="Delta Force" loading="lazy"></div><div class="game-title">DELTA FORCE <span>↗</span></div></a>
+          <a class="game-card art-marvel" href="#recargas"><div class="game-image"><img src="./assets/images/marvel-rivals.jpg" alt="Marvel Rivals" loading="lazy"></div><div class="game-title">MARVEL RIVALS <span>↗</span></div></a>
+          <a class="game-card game-more" href="#contacto"><div class="game-image"><span class="more-plus">＋</span><span class="game-tag tag-light">PRONTO</span></div><div class="game-title">MÁS JUEGOS <span>↗</span></div></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap reveal" id="ranking">
+      <div class="leaderboard glass-panel"><div class="leader-head"><div><p class="eyebrow">✦ TOP COMPRADORES</p><h2>COMUNIDAD <em>RIEMSA</em></h2></div><span class="leader-chip">FREE FIRE</span></div>
+        <div class="leader-period">RANKING DE LA COMUNIDAD</div>
+        <div class="leader-list"><div><b>1</b><span class="avatar">✦</span><strong>Jugador #1</strong><em>—</em></div><div><b>2</b><span class="avatar">◈</span><strong>Jugador #2</strong><em>—</em></div><div><b>3</b><span class="avatar">✧</span><strong>Jugador #3</strong><em>—</em></div><div><b>4</b><span class="avatar">✦</span><strong>Jugador #4</strong><em>—</em></div><div><b>5</b><span class="avatar">◈</span><strong>Jugador #5</strong><em>—</em></div><div><b>6</b><span class="avatar">✧</span><strong>Jugador #6</strong><em>—</em></div><div><b>7</b><span class="avatar">✦</span><strong>Jugador #7</strong><em>—</em></div><div><b>8</b><span class="avatar">◈</span><strong>Jugador #8</strong><em>—</em></div><div><b>9</b><span class="avatar">✧</span><strong>Jugador #9</strong><em>—</em></div><div><b>10</b><span class="avatar">✦</span><strong>Jugador #10</strong><em>—</em></div></div>
+        <p class="leader-note">Ranking ilustrativo: las compras y posiciones no se registran en esta versión de la página.</p>
+      </div>
+    </section>
+  </main>
+
+  <div class="winter-divider" aria-hidden="true"><span>✦</span><div class="winter-village">⌂　♧　⌂　♧　♧　⌂　♧　⌂　♧　⌂　♧　⌂　♧　⌂</div><span class="sleigh">☽ ── ✧ ── ✧</span></div>
+  <footer class="footer" id="contacto"><div class="wrap footer-grid"><div class="footer-about"><a class="brand" href="#inicio"><span class="brand-mark">♨</span><span>RIEM<span>SA</span></span></a><p>Recarga tus juegos favoritos con atención cercana y una experiencia clara.</p><a class="social-link" href="https://www.instagram.com/giovanny156112?utm_source=ig_web_button_share_sheet&avpt=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer" aria-label="Instagram RIEMSA">◎ <span>Instagram</span></a></div>
+      <div><h3>JUEGOS</h3><ul><li><a href="#juegos">Free Fire</a></li><li><a href="#juegos">Mobile Legends Bang Bang</a></li><li><a href="#juegos">PUBG Mobile</a></li><li><a href="#juegos">Ver catálogo</a></li></ul></div>
+      <div><h3>CONTACTO</h3><ul><li><a href="https://www.google.com/maps/search/?api=1&query=13a-85%2C+Cl.+4+Bis+%2313a-1%2C+Pereira%2C+Risaralda" target="_blank" rel="noopener noreferrer">Dirección: a 13a-85, Cl. 4 Bis #13a-1, Pereira, Risaralda</a></li><li><span>Lun–Sáb · 9:00 a. m. – 7:00 p. m.</span></li><li><span>Domingos · 10:00 a. m. – 4:00 p. m.</span></li></ul></div>
+    </div><div class="wrap footer-bottom"><span>© 2026 RIEMSA · Proyecto independiente</span><span>Las marcas pertenecen a sus respectivos propietarios.</span></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
